@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(45deg, #ff0080, #ff8c00, #40e0d0, #ff0080);
+  background-size: 300% 300%;
+  animation: bgMove 8s infinite alternate;
+  color: white;
+  transition: 0.5s;
+}
+
+.dark {
+  background: #0a0a0a !important;
+}
+
+@keyframes bgMove {
+  0% {
+    background-position: left;
+  }
+  100% {
+    background-position: right;
+  }
+}
+
+.container {
+  text-align: center;
+  z-index: 2;
+}
+
+h1 {
+  font-size: 70px;
+  font-weight: 800;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #fff, yellow, orange);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff;
+  }
+  to {
+    text-shadow: 0 0 40px yellow;
+  }
+}
+
+#typewriter {
+  font-size: 22px;
+  margin-top: 20px;
+  height: 30px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 10px;
+}
+
+.btn-main {
+  background: white;
+  color: #ff0080;
+}
+
+.btn-main:hover {
+  transform: scale(1.1);
+  background: yellow;
+}
+
+.toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: black;
+  color: white;
+}
+
+.music {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: white;
+  color: black;
+}
+
+/* Color Rain */
+.color {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  animation: fall 4s linear infinite;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-100px);
+  }
+  100% {
+    transform: translateY(100vh);
+  }
+}
+
+/* Firework */
+.firework {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  animation: explode 1s linear forwards;
+}
+
+@keyframes explode {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(25);
+    opacity: 0;
+  }
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  color: black;
+  padding: 30px;
+  border-radius: 20px;
+  display: none;
+  z-index: 5;
+  text-align: center;
+}
